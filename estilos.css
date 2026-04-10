@@ -1,0 +1,93 @@
+/* FONDO DEGRADADO ANIMADO */
+body {
+    background: linear-gradient(135deg, #435ce9, #80fa9b, #6af5ff, #fd2dda);
+    background-size: 400% 400%;
+    animation: fondoAnimado 10s ease infinite;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes fondoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* TÍTULO */
+h2 {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+/* CARD */
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border: none;
+}
+
+/* INPUTS */
+.form-control {
+    border-radius: 12px;
+    border: 2px solid #000000;
+}
+
+.form-control:focus {
+    border-color: #ff4081;
+    box-shadow: 0 0 8px rgba(255, 64, 129, 0.5);
+}
+
+/* BOTONES CON DEGRADADO */
+.btn {
+    border-radius: 25px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+/* GET */
+.btn-primary {
+    background: linear-gradient(45deg, #ff416c) !important;
+    color: white;
+}
+
+/* POST */
+.btn-success {
+    background: linear-gradient(45deg, #fa37d0 ) !important;
+    color: black;
+}
+
+/* PUT */
+.btn-warning {
+    background: linear-gradient(45deg, #3bf4fa) !important;
+    color: black;
+}
+
+/* DELETE */
+.btn-danger {
+    background: linear-gradient(45deg, #ff0844) !important;
+    color: white;
+}
+
+/* HOVER BOTONES */
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* CABECERA DE TABLA (ID, Nombre, etc.) */
+.table thead {
+    background: linear-gradient(45deg, #ff512f, #dd2476) !important;
+    color: white;
+    text-transform: uppercase;
+}
+
+/* QUITAR NEGRO DE BOOTSTRAP */
+.table-dark {
+    background: none !important;
+}
+
+/* FILAS */
+.table tbody tr:hover {
+    background-color: #ffe4ec;
+}
